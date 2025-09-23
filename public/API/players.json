@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Tamim Iqbal",
+    "image": "https://i.ibb.co.com/Df1FM9XQ/tamim-iqbal.png",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 4.5,
+    "bowling-style": "N/A",
+    "batting-style": "Left-handed",
+    "price": "$250,000"
+  },
+  {
+    "id": 2,
+    "name": "Shakib Al Hasan",
+    "image": "https://i.ibb.co.com/cSm53Hp8/sakib-al-hasan.jpg",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "rating": 4.9,
+    "bowling-style": "Slow left-arm orthodox",
+    "batting-style": "Left-handed",
+    "price": "$300,000"
+  },
+  {
+    "id": 3,
+    "name": "Taskin Ahmed",
+    "image": "https://i.ibb.co.com/XxJbdprR/taskin-ahmed.png",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 4.2,
+    "bowling-style": "Right-arm fast",
+    "batting-style": "Right-handed",
+    "price": "$180,000"
+  },
+  {
+    "id": 4,
+    "name": "Mehidy Hasan Miraz",
+    "image": "https://i.ibb.co.com/zh2qH639/mehedi-hasan-miraj.jpg",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "rating": 4.3,
+    "bowling-style": "Right-arm off-break",
+    "batting-style": "Right-handed",
+    "price": "$200,000"
+  },
+  {
+    "id": 5,
+    "name": "Najmul Hossain Shanto",
+    "image": "https://i.ibb.co.com/5Wc4cQ6x/nazmul-hasan-shanto.png",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 4.1,
+    "bowling-style": "Right-arm off-break",
+    "batting-style": "Left-handed",
+    "price": "$160,000"
+  },
+  {
+    "id": 6,
+    "name": "Liton Das",
+    "image": "https://i.ibb.co.com/HTpjGkPj/liton-das.png",
+    "country": "Bangladesh",
+    "role": "Wicket-keeper/Batsman",
+    "rating": 4.4,
+    "bowling-style": "N/A",
+    "batting-style": "Right-handed",
+    "price": "$220,000"
+  },
+  {
+    "id": 7,
+    "name": "Mushfiqur Rahim",
+    "image": "https://i.ibb.co.com/BHLYXn4f/mushfiqur-rahman.png",
+    "country": "Bangladesh",
+    "role": "Wicket-keeper/Batsman",
+    "rating": 4.6,
+    "bowling-style": "N/A",
+    "batting-style": "Right-handed",
+    "price": "$230,000"
+  },
+  {
+    "id": 8,
+    "name": "Mustafizur Rahman",
+    "image": "https://i.ibb.co.com/bjhBSSyY/mustafizur-rahman.png",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 4.7,
+    "bowling-style": "Left-arm medium-fast",
+    "batting-style": "Left-handed",
+    "price": "$275,000"
+  },
+  {
+    "id": 9,
+    "name": "Towhid Hridoy",
+    "image": "https://i.ibb.co.com/Q3zJvrFW/tawhid-hridoy.png",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 4.0,
+    "bowling-style": "Right-arm off-break",
+    "batting-style": "Right-handed",
+    "price": "$150,000"
+  },
+  {
+    "id": 10,
+    "name": "Kyle Mayers",
+    "image": "https://i.ibb.co.com/5XYbRJFV/kyle-mayers.png",
+    "country": "West Indies",
+    "role": "All-rounder",
+    "rating": 4.1,
+    "bowling-style": "Right-arm medium-fast",
+    "batting-style": "Left-handed",
+    "price": "$170,000"
+  },
+  {
+    "id": 11,
+    "name": "Shoriful Islam",
+    "image": "https://i.ibb.co.com/tp5C9Czm/shariful-islam.png",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 3.9,
+    "bowling-style": "Left-arm medium-fast",
+    "batting-style": "Left-handed",
+    "price": "$140,000"
+  },
+  {
+    "id": 12,
+    "name": "Mohammad Naim",
+    "image": "https://i.ibb.co.com/xWQbH0D/mohammad-naim.png",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 4.0,
+    "bowling-style": "N/A",
+    "batting-style": "Left-handed",
+    "price": "$150,000"
+  }
+]

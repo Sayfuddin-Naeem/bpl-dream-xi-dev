@@ -1,12 +1,15 @@
-import './App.css'
+import './App.css';
+import Navbar from './components/Navbar/Navbar';
+import AvailablePlayers from './components/features/AvailablePlayers/AvailablePlayers';
 
 function App() {
 
   return (
     <>
-      <h1>Hello, welcome!!</h1>
+      <Navbar></Navbar>
+      <AvailablePlayers></AvailablePlayers>
     </>
   )
-}
+};
 
-export default App
+export default App;
